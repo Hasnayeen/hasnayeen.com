@@ -85,7 +85,7 @@
     "isDynamicEntry": true
   },
   "resources/css/app.css": {
-    "file": "assets/app-B7sBf9js.css",
+    "file": "assets/app-l3-O9x1m.css",
     "name": "app",
     "names": [
       "app.css"
@@ -94,12 +94,18 @@
     "isEntry": true
   },
   "resources/css/footprint.css": {
-    "file": "assets/footprint-pv4ZbTg6.css",
+    "file": "assets/footprint-C2Y85Fon.css",
     "name": "footprint",
     "names": [
       "footprint.css"
     ],
     "src": "resources/css/footprint.css",
+    "isEntry": true
+  },
+  "resources/js/alphabet/main.ts": {
+    "file": "assets/main-D8yr_Mpu.js",
+    "name": "main",
+    "src": "resources/js/alphabet/main.ts",
     "isEntry": true
   },
   "resources/js/app.js": {
